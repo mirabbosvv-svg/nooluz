@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>nool.uz — CEFR English tayyorgarlik</title>
+
+  <!-- Branding: basic palette; customize in style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="logo" href="/">
+        <!-- Simple text logo; swap for SVG later -->
+        <span class="logo-mark">n</span>
+        <span class="logo-text">nool.uz</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#features">Xususiyatlar</a>
+        <a href="#mock">Mock testlar</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <div class="actions">
+        <button class="btn btn-outline">Kirish</button>
+        <button class="btn btn-primary">Ro‘yxatdan o‘tish</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Practice. Progress. Perfect.</h1>
+        <p>
+          CEFR darajalari (A2–C2) uchun mock testlar yeching, speaking va writing bo‘yicha
+          darhol feedback oling, va rivojlanishingizni kuzating.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mock">Mockni boshlash</a>
+          <a class="btn btn-ghost" href="#features">Ko‘proq bilish</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <!-- Quick progress demo (front-end only) -->
+        <div class="card">
+          <h3>Bugungi progress</h3>
+          <div class="progress">
+            <div id="progressBar" class="progress-bar" style="width: 0%"></div>
+          </div>
+          <p id="progressText">0% bajarildi</p>
+          <button id="progressBtn" class="btn btn-outline small">+10% qo‘shish</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Xususiyatlar</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>Multilevel mock tests</h3>
+          <p>CEFR darajalari uchun Listening, Reading va Use of English bo‘yicha testlar.</p>
+        </div>
+        <div class="feature">
+          <h3>Speaking feedback</h3>
+          <p>Ovoz yozing va fluency, pronunciation, vocabulary bo‘yicha baho oling.</p>
+        </div>
+        <div class="feature">
+          <h3>Writing feedback</h3>
+          <p>Essay yuboring va grammar, lexical range, coherence bo‘yicha tahlil oling.</p>
+        </div>
+        <div class="feature">
+          <h3>Progress & gamification</h3>
+          <p>Badge, level, streak — motivatsiyani yuqori darajada ushlash uchun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mock test starter (simple front-end prototype) -->
+  <section id="mock" class="mock">
+    <div class="container">
+      <h2>Mock testni boshlash</h2>
+      <div class="mock-card">
+        <label class="select-label" for="level">Daraja tanlang</label>
+        <select id="level" class="select">
+          <option value="A2">A2</option>
+          <option value="B1">B1</option>
+          <option value="B2">B2</option>
+          <option value="C1">C1</option>
+          <option value="C2">C2</option>
+        </select>
+        <button id="startMock" class="btn btn-primary">Boshlash</button>
+
+        <div id="questionArea" class="question-area hidden">
+          <div id="questionText" class="question-text"></div>
+          <div id="answers" class="answers"></div>
+          <button id="nextBtn" class="btn btn-outline small hidden">Keyingi savol</button>
+          <p id="resultText" class="result-text"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback blocks -->
+  <section id="feedback" class="feedback">
+    <div class="container feedback-grid">
+      <div class="card">
+        <h3>Writing</h3>
+        <textarea id="writingInput" placeholder="Essay yoki report matnini bu yerga yozing..."></textarea>
+        <button id="writingCheck" class="btn btn-outline">Oddiy tekshirish</button>
+        <p id="writingResult" class="muted"></p>
+      </div>
+
+      <div class="card">
+        <h3>Speaking (demo)</h3>
+        <p class="muted">MediaRecorder API bilan prototip — keyinroq AI tahlil qo‘shiladi.</p>
+        <div class="row">
+          <button id="recStart" class="btn btn-outline">Yozishni boshlash</button>
+          <button id="recStop" class="btn btn-outline">To‘xtatish</button>
+        </div>
+        <audio id="playback" controls class="hidden"></audio>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>nool.uz</strong>
+        <p class="muted">CEFR ingliz tili tayyorgarligi uchun platforma.</p>
+      </div>
+      <div>
+        <p class="muted">© 2025 nood.uz — Farg‘ona, O‘zbekiston</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

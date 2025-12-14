@@ -1,0 +1,127 @@
+/* Umumiy sozlamalar */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4f7;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  background: #004080;
+  color: white;
+  padding: 15px 30px;
+}
+
+.site-header .logo {
+  font-weight: 600;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.site-header .nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #ddd;
+}
+
+.site-header .nav a:hover {
+  color: #fff;
+}
+
+/* Tugmalar */
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #007BFF;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #007BFF;
+  color: #007BFF;
+}
+
+.btn-outline:hover {
+  background: #007BFF;
+  color: white;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #007BFF;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #004080;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+/* Progress bar */
+.progress {
+  background: #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 20px;
+  margin: 10px 0;
+}
+
+.progress-bar {
+  background: #28A745;
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+/* Features */
+.features {
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.features h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.site-footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
